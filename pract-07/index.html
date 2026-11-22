@@ -1,0 +1,73 @@
+<head>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+    <div class="task-box">
+        <h3>Завдання 1: Площа трикутника (формула Герона)</h3>
+        <input type="number" id="t1_a" placeholder="Введіть сторону a">
+        <input type="number" id="t1_b" placeholder="Введіть сторону b">
+        <input type="number" id="t1_c" placeholder="Введіть сторону c">
+        <button onclick="calcTask1()">Розрахувати</button>
+        <p class="result" id="res1"></p>
+    </div>
+
+    <div class="task-box">
+        <h3>Завдання 2: Площа за двома сторонами і кутом</h3>
+        <input type="number" id="t2_a" placeholder="Введіть сторону a">
+        <input type="number" id="t2_b" placeholder="Введіть сторону b">
+        <input type="number" id="t2_angle" placeholder="Введіть кут (в градусах)">
+        <button onclick="calcTask2()">Розрахувати</button>
+        <p class="result" id="res2"></p>
+    </div>
+
+    <div class="task-box">
+        <h3>Завдання 3: Площа за стороною і висотою</h3>
+        <input type="number" id="t3_a" placeholder="Введіть сторону a">
+        <input type="number" id="t3_h" placeholder="Введіть висоту h">
+        <button onclick="calcTask3()">Розрахувати</button>
+        <p class="result" id="res3"></p>
+    </div>
+
+    <div class="task-box">
+        <h3>Завдання 5: Площа за 3 сторонами і радіусом описаного кола</h3>
+        <input type="number" id="t5_a" placeholder="Введіть сторону a">
+        <input type="number" id="t5_b" placeholder="Введіть сторону b">
+        <input type="number" id="t5_c" placeholder="Введіть сторону c">
+        <input type="number" id="t5_r" placeholder="Введіть радіус R">
+        <button onclick="calcTask5()">Розрахувати</button>
+        <p class="result" id="res5"></p>
+    </div>
+
+    <div class="task-box">
+        <h3>Завдання 6: Перевірка на паліндром</h3>
+        <input type="text" id="t6_num" placeholder="Введіть число">
+        <button onclick="calcTask6()">Перевірити</button>
+        <p class="result" id="res6"></p>
+    </div>
+
+    <div class="task-box">
+        <h3>Завдання 7: Перевірка на анаграму</h3>
+        <input type="text" id="t7_w1" placeholder="Перше слово">
+        <input type="text" id="t7_w2" placeholder="Друге слово">
+        <button onclick="calcTask7()">Перевірити</button>
+        <p class="result" id="res7"></p>
+    </div>
+
+    <div class="task-box">
+        <h3>Завдання 8: Число Фібоначчі за номером</h3>
+        <input type="number" id="t8_n" placeholder="Введіть порядковий номер (від 1)">
+        <button onclick="calcTask8()">Знайти число</button>
+        <p class="result" id="res8"></p>
+    </div>
+
+    <div class="task-box">
+        <h3>Завдання 9: Чи є число числом Фібоначчі</h3>
+        <input type="number" id="t9_num" placeholder="Введіть число">
+        <button onclick="calcTask9()">Перевірити</button>
+        <p class="result" id="res9"></p>
+    </div>
+
+
+</body>
