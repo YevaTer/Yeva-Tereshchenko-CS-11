@@ -6,12 +6,16 @@ btn.addEventListener("click", () => {
     res.innerHTML = "";
     const word = inp.value.trim();
     
+    const stepDelay = 0.08; 
+    let index = 0;
+
     for (const letter of word) {
         if (letter === " ") {
             const space = document.createElement("span");
             space.style.display = "inline-block";
             space.style.width = "20px";
             res.appendChild(space);
+            index++; 
             continue;
         }
         
@@ -23,8 +27,11 @@ btn.addEventListener("click", () => {
         } else {
             img.src = `images/${letter}.png`;
         }
+        
         img.style.width = "50px";
+        img.style.setProperty("--anim-delay", `${(index * stepDelay).toFixed(2)}s`);
 
         res.appendChild(img);
+        index++;
     } 
 });
