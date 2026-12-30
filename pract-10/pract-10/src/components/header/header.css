@@ -1,0 +1,40 @@
+.site-header {
+  background: var(--accent);
+  color: #fff;
+  padding: 18px 0;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.brand {
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.nav {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.nav a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.cart-btn {
+  background: var(--accent-soft);
+  color: #163035;
+  border: none;
+  padding: 8px 14px;
+  cursor: pointer;
+  font-size: 12px;
+}
