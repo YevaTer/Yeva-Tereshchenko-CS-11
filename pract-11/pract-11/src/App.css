@@ -1,0 +1,14 @@
+.page {
+  max-width: 780px;
+  margin: 32px auto;
+  padding: 0 16px 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.timers-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
